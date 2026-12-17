@@ -1,0 +1,21 @@
+# Altium design files
+*.PcbDoc binary
+*.SchDoc binary
+*.PcbLib binary
+*.SchLib binary
+*.pcbdoc binary
+*.schdoc binary
+*.pcblib binary
+*.schlib binary
+
+# CAD / documents / images
+*.step binary
+*.STEP binary
+*.stp binary
+*.stl binary
+*.STL binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.xlsx binary
